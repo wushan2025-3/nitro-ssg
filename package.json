@@ -1,0 +1,17 @@
+{
+  "name": "my-nitro-ssg",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "nitro build",
+    "preview": "npx serve .output/public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "nitropack": "^2.13.4"
+  }
+}
